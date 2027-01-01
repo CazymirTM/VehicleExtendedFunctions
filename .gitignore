@@ -1,0 +1,10 @@
+# CLOSED SOURCE: this repo publishes only the files listed below.
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!LICENSE
+!docs/
+docs/*
+!docs/INSTALL.txt
+!docs/*.jpg

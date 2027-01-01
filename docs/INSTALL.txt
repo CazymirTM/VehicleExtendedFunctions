@@ -1,0 +1,68 @@
+Vehicle Extended Functions - driving aids for Scrap Mechanic Survival
+=====================================================================
+
+Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
+REQUIRES SMLoader 1.6.2 or newer: https://github.com/CazymirTM/SMLoader
+
+INSTALL
+-------
+1. Install SMLoader first (see its README).
+2. Open your game folder:
+   Steam -> right-click Scrap Mechanic -> Manage -> Browse local files.
+3. Copy the  SMLoader  folder from this zip into the game folder and allow it
+   to merge with the existing SMLoader folder. It adds:
+     SMLoader\mods\VehicleExtendedFunctions.dll
+4. Load a Survival world. All nine parts can be made in every Craftbot, the
+   Portable Craftbot included, from the start.
+
+SET UP A VEHICLE
+----------------
+1. Put the Body Control Module (BCM) anywhere on a vehicle with a driver's seat.
+2. Put the other parts on the vehicle. Camera, Parking Sensors, Front Assist and the
+   Multi-Function Camera look where their front points.
+3. Connect Tool: drag from the BCM to each part.
+   Adaptive Cruise Control also needs a wire to Front Assist and one to the
+   Multi-Function Camera.
+4. Press E on the BCM, put in batteries and set everything up.
+
+KEYS WHILE DRIVING (change them in the BCM)
+-------------------------------------------
+  B           rear camera on / off
+  K           cruise control: keep this speed / off
+  L           cruise control: back to the last speed
+  Up / Down   cruise speed up / down
+  Right       distance to the vehicle ahead (ACC)
+  M           Navigation Unit enlarged
+  S           ends cruise control, W is faster for a moment
+
+NAVIGATION UNIT
+---------------
+Mount it on the dashboard with the screen towards you and hook it to the BCM.
+In the seat: look at a key on the screen and click the left mouse button.
+On foot: look at a key and press E. It shows a live map, plans routes along the
+roads to saved places, known places and Beacons, and switches the other parts.
+
+GOOD TO KNOW
+------------
+- One battery lasts about 9 minutes of driving with every part hooked up, 30
+  with the BCM alone. The tray holds 10. Nobody in the seat = no use.
+- Hill Assist holds the brakes for 5 seconds when you stop on a hill. It works by
+  itself; the switch is in the BCM.
+- Front Assist only warns until a parking sensor faces the same way. To brake in
+  reverse it needs a sensor at the back.
+- Front Assist can't beat physics: very heavy or very fast vehicles, or ones
+  with little grip, can still hit something.
+- Co-op has not been tested. Everybody needs the mod.
+- Back up your world before trying any mod.
+
+UNINSTALL
+---------
+Delete  SMLoader\mods\VehicleExtendedFunctions.dll . Take the parts off your
+vehicles first: the game can't show parts of a mod that is gone.
+
+LICENCE
+-------
+Vehicle Extended Functions is closed-source freeware (c) 2027 CeZeY22: free to
+use, but no re-uploads, modified versions or reverse engineering. See LICENSE.
+
+Not affiliated with or endorsed by Axolot Games.
