@@ -68,6 +68,7 @@ When they are empty, every part stops.
 - Works with engines. Vehicles without engines (thrusters and so on) are pushed by the BCM itself, which uses more power.
 - Hill Assist works from about 4 degrees of slope, uphill and downhill, forwards and in reverse. It lets go after 5 seconds or as soon as you press W or S. After that it waits until you have driven again.
 - Routes follow the roads as far as they help and go straight across country for the rest. In worlds without roads, such as caves, the arrow points straight to the place.
+- With [SMJobsSystem](https://github.com/CazymirTM/SMJobsSystem) installed, **B** is also the key of its third skill. Change one of the two: here in the BCM, there in the jobs menu under Settings.
 - Front Assist can't beat physics: heavy, very fast or slippery vehicles can still hit something.
 - Co-op has not been tested. Everybody needs the mod.
 - Take the parts off before you uninstall.
